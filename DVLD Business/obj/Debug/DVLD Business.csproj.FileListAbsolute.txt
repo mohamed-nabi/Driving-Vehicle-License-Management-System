@@ -1,0 +1,27 @@
+C:\Users\ENIGMA\Desktop\programming\C# FULL PROJECT\DVLD\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD Business.dll
+C:\Users\ENIGMA\Desktop\programming\C# FULL PROJECT\DVLD\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD Business.pdb
+C:\Users\ENIGMA\Desktop\programming\C# FULL PROJECT\DVLD\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD DataAccess.dll
+C:\Users\ENIGMA\Desktop\programming\C# FULL PROJECT\DVLD\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD DataAccess.pdb
+C:\Users\ENIGMA\Desktop\programming\C# FULL PROJECT\DVLD\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.csproj.AssemblyReference.cache
+C:\Users\ENIGMA\Desktop\programming\C# FULL PROJECT\DVLD\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.csproj.CoreCompileInputs.cache
+C:\Users\ENIGMA\Desktop\programming\C# FULL PROJECT\DVLD\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Bus.13D7982A.Up2Date
+C:\Users\ENIGMA\Desktop\programming\C# FULL PROJECT\DVLD\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.dll
+C:\Users\ENIGMA\Desktop\programming\C# FULL PROJECT\DVLD\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.pdb
+D:\Programming Projects-20260626T204747Z-3-001\Programming Projects\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD Business.dll
+D:\Programming Projects-20260626T204747Z-3-001\Programming Projects\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD Business.pdb
+D:\Programming Projects-20260626T204747Z-3-001\Programming Projects\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD DataAccess.dll
+D:\Programming Projects-20260626T204747Z-3-001\Programming Projects\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD DataAccess.pdb
+D:\Programming Projects-20260626T204747Z-3-001\Programming Projects\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.csproj.AssemblyReference.cache
+D:\Programming Projects-20260626T204747Z-3-001\Programming Projects\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.csproj.CoreCompileInputs.cache
+D:\Programming Projects-20260626T204747Z-3-001\Programming Projects\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Bus.13D7982A.Up2Date
+D:\Programming Projects-20260626T204747Z-3-001\Programming Projects\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.dll
+D:\Programming Projects-20260626T204747Z-3-001\Programming Projects\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.pdb
+D:\My Programming Projects\Programming Projects\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD Business.dll
+D:\My Programming Projects\Programming Projects\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD Business.pdb
+D:\My Programming Projects\Programming Projects\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD DataAccess.dll
+D:\My Programming Projects\Programming Projects\DVLD After Watching Solution\DVLD Business\bin\Debug\DVLD DataAccess.pdb
+D:\My Programming Projects\Programming Projects\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.csproj.AssemblyReference.cache
+D:\My Programming Projects\Programming Projects\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.csproj.CoreCompileInputs.cache
+D:\My Programming Projects\Programming Projects\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Bus.13D7982A.Up2Date
+D:\My Programming Projects\Programming Projects\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.dll
+D:\My Programming Projects\Programming Projects\DVLD After Watching Solution\DVLD Business\obj\Debug\DVLD Business.pdb
