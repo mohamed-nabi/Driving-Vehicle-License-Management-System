@@ -13,4 +13,4 @@ An integrated desktop system for managing driver's licenses, issuing application
 
 ## Project Operation 🚀
 
-- To run the project on your device, open the Terminal and type :  ``` git clone git clone https://github.com/username/DVLD.git ```
+- To run the project on your device, open the Terminal and type :  ``` git clone https://github.com/mohamed-nabi/Driving-Vehicle-License-Management-System ```
